@@ -27,11 +27,4 @@ public class ClaseExamen {
 
         return resultado;
     }
-
-    public static void main(String[] args) {
-        List<Integer> primos = primos(12);
-        for (Integer n : primos) {
-            System.out.println(n.intValue());
-        }
-    }
 }
